@@ -1,0 +1,28 @@
+name: john_thomas
+description: "Dashboard de telemetría para carrito seguidor de línea 16-IR con PID y Bluetooth."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Estado reactivo
+  provider: ^6.1.2
+
+  # Bluetooth Classic Serial (compatible con HC-05 / HC-06 / ZS-040)
+  flutter_bluetooth_serial: ^0.4.0
+
+  # Permisos en tiempo de ejecución (BLUETOOTH_SCAN, BLUETOOTH_CONNECT, LOCATION)
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
